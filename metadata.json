@@ -1,0 +1,6 @@
+{
+  "name": "Secure Photo Collaboration Portal",
+  "description": "An end-to-end encrypted photo sharing and real-time review portal for elite photographers and their clients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
